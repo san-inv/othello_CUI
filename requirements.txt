@@ -1,0 +1,8 @@
+# No external dependencies required
+# This project uses only Python standard library
+
+# For development (optional)
+# pytest>=7.0
+# black>=22.0
+# flake8>=4.0
+# mypy>=0.950
